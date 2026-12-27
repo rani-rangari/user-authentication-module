@@ -2,44 +2,37 @@
 
 # User Authentication Module
 
-Made by **[Rani Rangari](https://linkedin.com/in/rani-rangari)** • **[EdgeCaseExchange](https://edgecaseexchange.com)**
+Built by **[Rani Rangari](https://linkedin.com/in/rani-rangari)** • **[EdgeCaseExchange](https://edgecaseexchange.com)**
 
-A full-stack authentication kit built with **React**, **Spring Boot**, and **MySQL**.
+Architecture reference for authentication system using **React 19.2**, **TypeScript 6.0**, **Tailwind v4**, **Spring Boot 4.1**, and **MySQL**.
 
 </div>
 
 ---
 
-## ✨ Key Specifications & Features
+## Key Specifications
 
-- 🔑 **OAuth2 Identity Sync:** One-click social login via Google and GitHub with profile synchronization.
-- ✉️ **Magic Links:** Expiration-managed, single-use passwordless login sent directly to user inboxes.
-- 🛡️ **Cookie Defense & Security:** Cross-origin `SameSite=Strict` HTTP-only cookie layers.
-- 📊 **Security Audit Logging:** Comprehensive application-level event history tracking logins and token requests.
-- 📱 **Device Control Center:** Real-time active session management with atomic session revocation and a database kill-switch.
+-  **OAuth2 & Magic Links:** Social sign-in (Google, GitHub) with profile sync and expiring single-use sign-in links.
+-  **Security Audit Logging:** Comprehensive application-level event history tracking logins and token requests.
+-  **Device Control Center:** Real-time active session management with atomic session revocation and a database kill-switch.
 
 ---
 
-## 📁 Repository Files & Documentation
+## Repository Contents
 
-| File | Description | Quick Link |
-| :--- | :--- | :--- |
-| **`README.md`** | Main project overview, features, and quick links | 📄 [View File](./README.md) |
-| **`setup.md`** | Step-by-step setup guide for Docker Compose and local development | 🚀 [View Guide](./setup.md) |
-| **`architecture.md`** | System architecture diagrams, OAuth2 sequence flows, and security design | 🏛️ [View Architecture](./architecture.md) |
-| **`folder-setup.md`** | Interactive clickable directory tree for frontend and backend files | 📂 [View Structure](./folder-setup.md) |
-| **`docker-compose.yml`** | Multi-container Docker configuration for MySQL, Spring Boot, and Nginx | 🐳 [View Docker Spec](./docker-compose.yml) |
-| **`openapi.json`** | OpenAPI / Swagger specification for REST API endpoints | 🔌 [View API Spec](./openapi.json) |
-| **`schema.sql`** | Database table initialization and DDL setup scripts | 🗄️ [View Schema](./schema.sql) |
-| **`.env.example`** | Environment variable template for API keys, DB passwords, and secrets | 🔑 [View Template](./.env.example) |
-| **`.gitignore`** | Git exclusion configuration for secrets, node_modules, and target builds | 🙈 [View Gitignore](./.gitignore) |
+| File | Purpose |
+| :--- | :--- |
+| [`architecture.md`](./architecture.md) | System boundaries, auth/OAuth2 flows, security notes |
+| [`schema.sql`](./schema.sql) | Core tables and DDL definitions |
+| [`openapi.json`](./openapi.json) | REST API contract |
+| [`docker-compose.yml`](./docker-compose.yml) | Local container topology (MySQL, Spring Boot, Nginx/web) |
+| [`.env.example`](./.env.example) | Required environment variables |
+| [`setup.md`](./setup.md) | Local setup notes |
+| [`folder-setup.md`](./folder-setup.md) | Frontend and backend package layout |
 
 ---
 
-## 🛡️ License & Credits
+## Sample Scope & Access
 
-Designed & Maintained by **Rani Rangari** • Powered by **[EdgeCaseExchange](https://edgecaseexchange.com)**.
-
-> 🚀 **Ready to deploy or integrate this into your project?**  
-> **[Get Instant Access Here](https://www.edgecaseexchange.com/user-authentication)**
+This public repository contains architecture docs, schemas, API specs, and sample configuration rather than the complete private implementation. Full source code and test suites are listed on [edgecaseexchange.com/user-authentication](https://www.edgecaseexchange.com/user-authentication).
 
