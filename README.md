@@ -18,6 +18,16 @@ Architecture reference for authentication system using **React 19.2**, **TypeScr
 
 ---
 
+##  Screenshots
+
+![Audit](https://github.com/rangari-rani/buildwithrani-react-springboot-ecommerce/blob/25f9dedd42809e989f8d3c79c6d73c204c06cd31/frontend/public/audit.png)
+
+![List Order](https://github.com/rangari-rani/buildwithrani-react-springboot-ecommerce/blob/1446b4d38f40087f47083fcf5e815c11e1b3493b/frontend/public/listorder.png)
+
+![List Product](https://github.com/rangari-rani/buildwithrani-react-springboot-ecommerce/blob/1446b4d38f40087f47083fcf5e815c11e1b3493b/frontend/public/listproduct.png)
+
+---
+
 ## Repository Contents
 
 | File | Purpose |
