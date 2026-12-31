@@ -4,7 +4,7 @@
 
 Built by **[Rani Rangari](https://linkedin.com/in/rani-rangari)** • **[EdgeCaseExchange](https://edgecaseexchange.com)**
 
-Architecture reference for authentication system using **React 19.2**, **TypeScript 6.0**, **Tailwind v4**, **Spring Boot 4.1**, and **MySQL**.
+Architecture reference for a decoupled authentication system using **React**, **TypeScript**, **Tailwind**, **Spring Boot**, and **MySQL**.
 
 </div>
 
@@ -12,19 +12,19 @@ Architecture reference for authentication system using **React 19.2**, **TypeScr
 
 ## Key Specifications
 
--  **OAuth2 & Magic Links:** Social sign-in (Google, GitHub) with profile sync and expiring single-use sign-in links.
--  **Security Audit Logging:** Comprehensive application-level event history tracking logins and token requests.
--  **Device Control Center:** Real-time active session management with atomic session revocation and a database kill-switch.
+- **OAuth2 & Magic Links:** Google/GitHub social sign-in with provider collision isolation, scoped `SameSite=Lax` cookies on `/api/auth`, and expiring single-use sign-in links using atomic consumption (`WHERE token_consumed = false`).
+- **Device Control Center:** Refresh-token rotation with reuse detection, per-device active session management, atomic revocation, and a database kill-switch.
+- **Security Audit Logging:** Append-only, application-level event history tracking logins, revocations, and token requests.
 
 ---
 
-##  Screenshots
+## Screenshots
 
 _Device Session_
-![Device Sesion](https://github.com/rani-rangari/user-authentication-module/blob/8e9ca6d8f55fb8602c8190c086035658fbb733fd/magiclink.png)
+![Device Session](./magiclink.png)
 
 _Audit Logging_
-![Audit Trail](https://github.com/rani-rangari/user-authentication-module/blob/8e9ca6d8f55fb8602c8190c086035658fbb733fd/audit.png)
+![Audit Trail](./audit.png)
 
 ---
 
@@ -44,5 +44,4 @@ _Audit Logging_
 
 ## Sample Scope & Access
 
-This public repository contains architecture docs, schemas, API specs, and sample configuration rather than the complete private implementation. Full source code and test suites are listed on [edgecaseexchange.com/user-authentication](https://www.edgecaseexchange.com/user-authentication).
-
+This public repository contains architecture docs, schemas, API specs, and sample configuration rather than the complete private implementation. The full private codebase includes JUnit 5/Mockito tests with 98%+ JaCoCo coverage and is listed on [edgecaseexchange.com/user-authentication](https://www.edgecaseexchange.com/user-authentication).
